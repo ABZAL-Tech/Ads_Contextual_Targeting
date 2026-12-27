@@ -92,6 +92,3 @@ here); an 8-vCPU machine at about $0.40/hour.
 Daily incremental runs are much cheaper because only new URLs are processed. At this scale
 the pipeline needs chunked processing, a shared cache and a distributed per-domain queue.
 
-## 5. Next steps
-Label the review sample and report precision/recall; run with crawling and embeddings and
-re-check thresholds; add exclusion and exact-match rules to the target format.
